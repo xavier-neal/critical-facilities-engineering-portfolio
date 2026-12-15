@@ -13,7 +13,7 @@ Atlanta, Georgia
 |---|---|
 | [Technical Development](./01-technical-development/) | Per Scholas curriculum, competency tracking, and technical learning objectives |
 | [Certifications and Training](./02-certifications-and-training/) | Safety training, professional credentials, and ongoing development |
-
+| [Electrical Systems](./03-electrical-systems/) | Electrical fundamentals, power distribution, diagram analysis, and troubleshooting |
 ---
 
 ## Professional Overview
