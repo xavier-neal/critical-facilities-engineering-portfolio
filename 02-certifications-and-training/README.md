@@ -1,27 +1,36 @@
+
 # Certifications and Professional Training
 
 This section documents completed safety training, professional credentials, and ongoing technical development relevant to critical facilities, data center infrastructure, and engineering operations.
 
-## Technical Safety Training
+## Completed Technical Safety Training
 
-| Training | Provider | Completion Date | Status |
+| Training | Provider | Completion Date | Supporting Evidence |
 |---|---|---|---|
-| OSHA 10-Hour General Industry Training | 360training | December 7, 2026 | Completed |
-| NFPA 70E 2024: Standard for Electrical Safety in the Workplace | 360training | December 9, 2026 | Completed |
+| OSHA 10-Hour General Industry Training | 360training | December 7, 2026 | [View Certificate](./osha-10-general-industry.pdf) |
+| NFPA 70E 2024: Standard for Electrical Safety in the Workplace | 360training | December 9, 2026 | [View Certificate](./nfpa-70e-2024.pdf) |
 
-### OSHA 10-Hour General Industry
+### OSHA 10-Hour General Industry Training
 
-- Training duration: 10 hours
-- Continuing education units: 1.0 CEU
-- Focus: General industry workplace safety and hazard awareness
-- Evidence: Certificate of completion
+- **Provider:** 360training
+- **Status:** Completed
+- **Completion Date:** December 7, 2026
+- **Training Duration:** 10 hours
+- **Continuing Education Units:** 1.0 CEU
+- **Technical Focus:** General industry workplace safety, hazard recognition, and injury prevention.
 
-### NFPA 70E 2024
+**Supporting Evidence:** [View OSHA 10-Hour Certificate of Completion](./osha-10-general-industry.pdf)
 
-- Training duration: 4 hours
-- Certificate expiration: December 9, 2029
-- Focus: Electrical workplace safety and electrical hazard awareness
-- Evidence: Certificate of completion
+### NFPA 70E 2024: Standard for Electrical Safety in the Workplace
+
+- **Provider:** 360training — OSHA Campus
+- **Status:** Completed
+- **Completion Date:** December 9, 2026
+- **Certificate Expiration:** December 9, 2029
+- **Training Duration:** 4 hours
+- **Technical Focus:** Electrical workplace safety, electrical hazard awareness, and safe work principles.
+
+**Supporting Evidence:** [View NFPA 70E Certificate of Completion](./nfpa-70e-2024.pdf)
 
 ## Emergency Management Training
 
@@ -32,23 +41,37 @@ This section documents completed safety training, professional credentials, and 
 | IS-700: An Introduction to the National Incident Management System | FEMA | Completed |
 | IS-800: National Response Framework, An Introduction | FEMA | Completed |
 
+Emergency management training provides a foundation in incident coordination, organizational accountability, emergency response frameworks, and structured communication.
+
 ## Technical Training in Progress
 
-| Program | Focus | Status |
+| Program | Institution | Status |
 |---|---|---|
-| Per Scholas Critical Facilities Technician | Critical infrastructure and engineering operations | In Progress |
+| Critical Facilities Technician | Per Scholas | In Progress |
 
-## Planned Credentials
+**Program Start Date:** November 30, 2026
 
-| Credential | Technical Focus |
-|---|---|
-| EPA Section 608 | Refrigerant handling and HVAC regulatory compliance |
+**Program Duration:** 15 weeks
+
+Technical training focuses on electrical distribution, mechanical systems, critical cooling, industrial controls, building management systems, maintenance, troubleshooting, and operational safety.
+
+[View Technical Development and Curriculum Progress](../01-technical-development/)
+
+## Planned Industry Credentials
+
+| Credential | Technical Focus | Status |
+|---|---|---|
+| EPA Section 608 | Refrigerant handling and HVAC regulatory compliance | Planned |
+
+Additional industry credentials will be evaluated based on technical relevance, employer requirements, and alignment with critical facilities responsibilities.
 
 ## Additional Professional Training
 
 - CDC Bloodborne Pathogens Training
 - CITI Human Subjects Research — Social and Behavioral Research
 - OraQuick ADVANCE Rapid HIV-1/2 Antibody Test Training
+
+These training experiences complement my professional background in safety awareness, procedural compliance, documentation, and risk management.
 
 ## Professional Development Objectives
 
@@ -65,7 +88,7 @@ Certificates of completion, professional certifications, and ongoing training ar
 
 Training completion does not independently establish qualification or authorization to perform hazardous electrical, mechanical, or refrigerant-related work.
 
-Supporting documentation is maintained with appropriate protection of personal information.
+Public certificate previews conceal selected credential identifiers and verification codes. Original documentation is maintained privately and available upon request for appropriate credential verification.
 
 ---
 
