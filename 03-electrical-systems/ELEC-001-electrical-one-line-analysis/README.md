@@ -12,8 +12,8 @@
 | Curriculum Alignment | Module 620 — Basic Technician and Safety Skills |
 | Reference System | University of Connecticut Chiller Plant |
 | Primary Drawing | E-300, Detail 1 |
-| Project Status | In Development |
-| Version | 0.2 |
+| Project Status | In Development — Technical Review Pending |
+| Version | 0.3 |
 
 ## Executive Summary
 
@@ -66,6 +66,33 @@ This educational analysis develops technical competencies relevant to critical f
 Detail 1 illustrates electrical distribution relationships and the proposed temporary chiller connection. Detail 2 provides a corresponding physical front elevation of the unit substation.
 
 The detailed analysis presented in this revision is limited to these drawing details.
+## Electrical One-Line Diagram Reconstruction
+
+A simplified electrical one-line diagram was reconstructed using Draw.io to illustrate the USS-2 electrical distribution configuration documented in UConn Chiller Plant drawing E-300, Detail 1.
+
+The reconstruction illustrates the relationship between the step-down transformer, main circuit breaker, distribution bus, downstream protective devices, and connected equipment.
+
+### Diagram Preview
+
+![USS-2 Electrical One-Line Diagram](./diagrams/uss-2-one-line.png)
+
+### Supporting Technical Artifacts
+
+| Artifact | Format | Access |
+|---|---|---|
+| Electrical One-Line Diagram | PNG | [View Diagram](./diagrams/uss-2-one-line.png) |
+| Printable Technical Drawing | PDF | [View PDF](./diagrams/uss-2-one-line.pdf) |
+| Editable Diagram Source | Draw.io | [View Source File](./diagrams/uss-2-one-line.drawio) |
+| Diagram Documentation | Markdown | [View Documentation](./diagrams/README.md) |
+
+### Artifact Verification
+
+The PNG and PDF files were opened and visually reviewed following upload to GitHub. The editable Draw.io source file was reopened to confirm that the diagram remained accessible and editable.
+
+### Scope and Limitations
+
+This reconstruction is intended for educational technical analysis. Selected components and drawing details have been omitted for clarity. It does not represent an independently validated engineering design or an as-built drawing and is not intended for construction, installation, or operational use.
+
 
 ## Technical Background
 
