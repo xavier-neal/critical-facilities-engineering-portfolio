@@ -13,7 +13,7 @@
 | Reference System | University of Connecticut Chiller Plant |
 | Primary Drawing | E-300, Detail 1 |
 | Project Status | In Development — Technical Review Pending |
-| Version | 0.3 |
+| Version | 0.4 |
 
 ## Executive Summary
 
@@ -388,12 +388,18 @@ This project is not an approved electrical switching, troubleshooting, or isolat
 | Electrical drawing register | Documented |
 | Equipment identification and ratings | Documented |
 | Source-to-load distribution analysis | Documented |
-| Applied electrical calculations | Documented |
+| Applied electrical calculations | Recalculated and verified |
 | Electrical protection analysis | Initial analysis documented |
 | Operational reliability considerations | Initial analysis documented |
-| Original simplified electrical diagram | Planned |
+| Simplified electrical diagram reconstruction | Completed |
+| PNG and PDF technical artifacts | Completed |
+| Editable Draw.io source file | Completed |
+| GitHub artifact integration | Completed |
+| Artifact accessibility and functionality | Verified |
 | Scenario-based troubleshooting | Planned |
-| Final technical review | Pending |
+| Final technical review | In Progress |
+
+
 
 ## Revision History
 
@@ -401,6 +407,10 @@ This project is not an approved electrical switching, troubleshooting, or isolat
 |---|---|---|
 | 0.1 | December 15, 2026 | Initial project scope and reference documentation |
 | 0.2 | December 15, 2026 | Added drawing-based equipment specifications, distribution analysis, electrical calculations, and operational reliability considerations |
+| 0.3 | December 17, 2026 | Added simplified electrical one-line reconstruction, supporting technical artifacts, and GitHub integration |
+| 0.4 | December 17, 2026 | Verified artifact functionality, recalculated electrical results, and updated the project development register |
+
+
 
 ---
 
