@@ -48,9 +48,10 @@ Each scenario follows a structured diagnostic framework:
 
 | Scenario ID | Scenario | Technical Focus | Status |
 |---|---|---|---|
-| TS-001 | Temporary Chiller Power Loss | Electrical distribution and fault isolation reasoning | Planned |
+| TS-001 | [Temporary Chiller Power Loss](./TS-001-temporary-chiller-power-loss.md) | Electrical distribution and fault isolation reasoning | Draft Complete — Review Pending |
 | TS-002 | Multiple Downstream Equipment Failures | Shared infrastructure dependencies | Planned |
 | TS-003 | Transformer Loading and Capacity Assessment | Electrical calculations and equipment limitations | Planned |
+
 
 ## Core Competencies
 
