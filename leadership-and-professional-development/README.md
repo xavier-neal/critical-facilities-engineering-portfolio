@@ -22,7 +22,7 @@ These initiatives emphasize clear technical communication, knowledge sharing, ac
 
 | Project ID | Initiative | Primary Focus | Status |
 |---|---|---|---|
-| LEAD-001 | Technical Communication & Cohort Development | Collaborative documentation and written communication | Documentation in Progress |
+| LEAD-001 | [Technical Communication & Cohort Development](./LEAD-001-technical-communication-guide/) | Collaborative documentation and written communication | Initial Documentation Complete |
 | LEAD-002 | Technical Knowledge Sharing & Spaced Repetition | Peer learning and structured study resources | Documentation Planned |
 
 ---
