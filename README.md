@@ -29,6 +29,7 @@ My career objective is to contribute to infrastructure reliability, operational 
 | [Certifications and Training](./02-certifications-and-training/) | Completed safety training, professional credentials, and ongoing development |
 | [Electrical Systems](./03-electrical-systems/) | Electrical fundamentals, power distribution, diagram interpretation, and troubleshooting |
 | [Leadership & Professional Development](./leadership-and-professional-development/) | Collaborative leadership, technical communication, knowledge sharing, and professional development initiatives |
+
 Additional technical sections and project documentation will be introduced as training and independent projects progress.
 
 ---
