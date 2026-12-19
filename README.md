@@ -5,7 +5,7 @@
 
 **MPH | Per Scholas Critical Facilities Technician Trainee**
 
-Atlanta, Georgia | [LinkedIn](https://www.linkedin.com/in/xavier-neal-688889216/)
+Atlanta, Georgia | [LinkedIn](https://www.linkedin.com/in/xavier-neal)
 
 ---
 
