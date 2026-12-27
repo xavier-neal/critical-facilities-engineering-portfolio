@@ -1,25 +1,22 @@
 
 # Xavier Neal
 
-### Critical Facilities | Data Center Infrastructure | Engineering Operations
+### Critical facilities technician trainee | Atlanta, GA
 
-**MPH | Per Scholas Critical Facilities Technician Trainee**
+[Interactive portfolio](https://xavier-neal.github.io/) | [Resume PDF](https://xavier-neal.github.io/xavier-neal-resume.pdf) | [LinkedIn](https://www.linkedin.com/in/xavier-neal/)
 
-Atlanta, Georgia | [LinkedIn](https://www.linkedin.com/in/xavier-neal)
+I am training at Per Scholas for an entry-level role in data center facilities and engineering operations. I expect to finish in March 2027. My background includes an MPH, federal grant review and training and supervising 70+ employees in event operations.
 
----
+## Start with a work sample
 
-## Professional Overview
+| Question | Evidence |
+|---|---|
+| Where does the temporary chiller get power? | [Follow the 4,160 V supply through USS-2 to the 480 V bus](./03-electrical-systems/ELEC-001-electrical-one-line-analysis/) |
+| What if only that chiller is unavailable? | [Compare possible causes and separate confirmed facts from open questions](./03-electrical-systems/ELEC-001-electrical-one-line-analysis/troubleshooting/TS-001-temporary-chiller-power-loss.md) |
+| How would I document a rising temperature? | [Review the round sheet, calculations and simulated work order](./04-facility-operations/OPS-001/) |
+| What happens when utility power drops? | [Run the power and cooling simulation](https://xavier-neal.github.io/#power-panel) |
 
-I hold a Bachelor of Science in Public Health and a Master of Public Health from Georgia Southern University and am currently pursuing technical training in critical facilities and data center infrastructure through Per Scholas.
-
-My professional background includes epidemiology, environmental research, operational coordination, technical documentation, and team leadership. These experiences have developed my foundation in analytical problem-solving, risk assessment, process management, and evidence-based decision-making.
-
-My current technical development focuses on the electrical, mechanical, cooling, controls, safety, and operational systems that support mission-critical infrastructure.
-
-My career objective is to contribute to infrastructure reliability, operational continuity, equipment maintenance, and safe engineering operations within high-availability environments.
-
----
+The electrical study uses a public bid drawing. The troubleshooting, rounds and simulator exercises are educational scenarios. My training record distinguishes completed modules from planned work.
 
 ## Portfolio Navigation
 
@@ -30,7 +27,7 @@ My career objective is to contribute to infrastructure reliability, operational 
 | [Electrical Systems](./03-electrical-systems/) | Electrical fundamentals, power distribution, diagram interpretation, and troubleshooting |
 | [Leadership & Professional Development](./leadership-and-professional-development/) | Collaborative leadership, technical communication, knowledge sharing, and professional development initiatives |
 
-Additional technical sections and project documentation will be introduced as training and independent projects progress.
+[Facility operations](./04-facility-operations/OPS-001/) covers trend interpretation and shift documentation.
 
 ---
 
