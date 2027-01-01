@@ -3,7 +3,7 @@
 
 ### Critical facilities technician trainee | Atlanta, GA
 
-[Interactive portfolio](https://xavier-neal.github.io/) | [Resume PDF](https://xavier-neal.github.io/xavier-neal-resume.pdf) | [LinkedIn](https://www.linkedin.com/in/xavier-neal/)
+[Interactive portfolio](https://xavierneal.dev/) | [Resume PDF](https://xavierneal.dev/xavier-neal-resume.pdf) | [LinkedIn](https://www.linkedin.com/in/xavier-neal/)
 
 I am training at Per Scholas for an entry-level role in data center facilities and engineering operations. I expect to finish in March 2027. My background includes an MPH, federal grant review and training and supervising 70+ employees in event operations.
 
@@ -14,7 +14,8 @@ I am training at Per Scholas for an entry-level role in data center facilities a
 | Where does the temporary chiller get power? | [Follow the 4,160 V supply through USS-2 to the 480 V bus](./03-electrical-systems/ELEC-001-electrical-one-line-analysis/) |
 | What if only that chiller is unavailable? | [Compare possible causes and separate confirmed facts from open questions](./03-electrical-systems/ELEC-001-electrical-one-line-analysis/troubleshooting/TS-001-temporary-chiller-power-loss.md) |
 | How would I document a rising temperature? | [Review the round sheet, calculations and simulated work order](./04-facility-operations/OPS-001/) |
-| What happens when utility power drops? | [Run the power and cooling simulation](https://xavier-neal.github.io/#power-panel) |
+| How do speed and loop resistance affect pump flow? | [Compare the pump and system curves](https://xavierneal.dev/lab/#pump-curves) · [Related coursework](./02-certifications-and-training/schneider-electric/) |
+| What happens when utility power drops? | [Run the power and cooling simulation](https://xavierneal.dev/#power-panel) |
 
 The electrical study uses a public bid drawing. The troubleshooting, rounds and simulator exercises are educational scenarios. My training record distinguishes completed modules from planned work.
 

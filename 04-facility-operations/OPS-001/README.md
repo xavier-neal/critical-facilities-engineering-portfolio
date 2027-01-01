@@ -1,6 +1,6 @@
 # OPS-001 | Inlet temperature alarm and shift handoff
 
-[Try the interactive round](https://xavier-neal.github.io/#rounds) | [Download the readings](./readings.csv)
+[Try the interactive round](https://xavierneal.dev/#rounds) | [Download the readings](./readings.csv)
 
 This is a desk exercise with synthetic data. The alert setting belongs to the exercise only. The equipment names and work order are fictional.
 

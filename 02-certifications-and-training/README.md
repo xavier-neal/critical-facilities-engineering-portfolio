@@ -32,6 +32,10 @@ This section documents completed safety training, professional credentials, and 
 
 **Supporting Evidence:** [View NFPA 70E Certificate of Completion](./nfpa-70e-2024.pdf)
 
+## Mechanical and cooling coursework
+
+On December 31, 2026, I completed three courses in data center cooling architectures and one in pump types and performance through Schneider Electric University. [Review the four course records and related simulations](./schneider-electric/).
+
 ## Emergency Management Training
 
 | Training | Issuing Organization | Status |
