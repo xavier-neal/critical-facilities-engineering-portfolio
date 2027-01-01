@@ -23,9 +23,9 @@ Develop the foundational technical knowledge, practical skills, safety awareness
 |---|---|---|---|
 | 646 | Introduction to Data Centers | Completed | Course completion reported |
 | 501 | OSHA and NFPA Safety Training | Completed | [Safety Training Certificates](../02-certifications-and-training/) |
-| 620 | Basic Technician and Safety Skills | In Progress | Technical documentation in development |
-| 621 | Pipes, Pumps, and Valves | Not Started | Pending |
-| 622 | Pneumatics and Hydraulics | Not Started | Pending |
+| 620 | Basic Technician and Safety Skills | Completed | [Drawing and tool selection notes](https://xavierneal.dev/cases/#gallery) |
+| 621 | Pipes, Pumps, and Valves | Completed | [Chilled-water loop notes](https://xavierneal.dev/cases/#gallery) |
+| 622 | Pneumatics and Hydraulics | In Progress | Coursework underway |
 | 623 | Basic Electricity | Not Started | Pending |
 | 624 | Sensors, Actuators, and Calibration | Planned | Pending |
 | 625 | Pumps and Motors | Planned | Pending |
@@ -55,7 +55,8 @@ Module completion reflects training progress and does not independently establis
 | December 7, 2026 | Completed OSHA 10-Hour General Industry Training |
 | December 9, 2026 | Completed NFPA 70E 2024 electrical safety training |
 | December 14, 2026 | Established initial technical portfolio and curriculum progress documentation |
-| December 31, 2026 | Completed [four independent Schneider Electric courses](../02-certifications-and-training/schneider-electric/) on cooling architectures and pumps. Per Scholas module statuses remain as recorded on December 14. |
+| December 31, 2026 | Completed [four independent Schneider Electric courses](../02-certifications-and-training/schneider-electric/) on cooling architectures and pumps. |
+| December 31, 2026 | Progress check — 620 and 621 complete, 622 underway. Four modules completed overall. |
 
 ## Competency Documentation Framework
 
